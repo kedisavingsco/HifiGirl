@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HifiGirl — CUE Splitter for Android (ARM64)</title>
+  <style>
+    :root {
+      --bg: #F5EFE6;
+      --surface: #FFFFFF;
+      --surface-alt: #EDE4D5;
+      --accent: #B36D1C;
+      --accent-blue: #1D6FB8;
+      --border: #D8C9B4;
+      --text: #211A13;
+      --muted: #6B5C4A;
+      --ok: #2E8B57;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand img {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.25rem;
+      letter-spacing: 2.5px;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 0.78rem;
+      letter-spacing: 1.2px;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    .lang-btn {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .banner {
+      width: 100%;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      margin-bottom: 20px;
+      display: block;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 0.92rem;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 14px 0 10px;
+    }
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent);
+      color: #14100C;
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: 1px;
+      padding: 13px 22px;
+      border-radius: 10px;
+    }
+    .btn-secondary {
+      display: inline-block;
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 18px;
+      border-radius: 10px;
+    }
+    ol, ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    .sha {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      word-break: break-all;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .badge {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+    .ru { display: none; }
+    body.lang-ru .en { display: none; }
+    body.lang-ru .ru { display: initial; }
+    body.lang-ru div.ru, body.lang-ru ol.ru, body.lang-ru ul.ru, body.lang-ru p.ru { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="logo-512.png" alt="HifiGirl CUE Splitter Logo" />
+        <div>
+          <h1>HifiGirl • CUE Splitter</h1>
+          <p class="en">Hi-Fi Archiver Edition • ARM64 Android v1.0.0</p>
+          <p class="ru">Для Hi-Fi архиваторов • ARM64 Android v1.0.0</p>
+        </div>
+      </div>
+      <button class="lang-btn" id="langToggle" type="button">RU / EN</button>
+    </header>
+
+    <img class="banner" src="banner-1024x500.png" alt="HifiGirl CUE Splitter Banner" />
+
+    <div class="card">
+      <h2 class="en">Download &amp; Install on Android (Sideload)</h2>
+      <h2 class="ru">Скачать и установить на Android (APK)</h2>
+
+      <p class="en">100% offline, open-source <code>.cue</code> + <code>.flac</code>/<code>.wav</code>/<code>.ape</code> album splitter for Android 9–16 (<code>arm64-v8a</code>), with built-in English &amp; Russian UI and automatic UTF-8 / Windows-1251 (CP1251) Cyrillic decoding.</p>
+      <p class="ru">Полностью офлайн-утилита с открытым исходным кодом для точной покадровой нарезки образов <code>.cue</code> + <code>.flac</code>/<code>.wav</code>/<code>.ape</code> на Android 9–16 (<code>arm64-v8a</code>). Встроенный интерфейс EN/RU и автоопределение кодировки UTF-8 / Windows-1251 (кириллица).</p>
+
+      <div class="cta-row">
+        <a class="btn-primary en" href="../releases/latest">DOWNLOAD v1.0.0 APK (GITHUB RELEASES)</a>
+        <a class="btn-primary ru" href="../releases/latest">СКАЧАТЬ v1.0.0 APK (GITHUB RELEASES)</a>
+        <a class="btn-secondary en" href="../">View Source on GitHub</a>
+        <a class="btn-secondary ru" href="../">Исходный код на GitHub</a>
+      </div>
+
+      <ol class="en">
+        <li>Tap <strong>Download v1.0.0 APK</strong> above and grab <code>CUE-Splitter-v1.0.0-arm64.apk</code> from the latest GitHub Release.</li>
+        <li>Open the downloaded APK on your Android 9+ (<code>arm64-v8a</code>) phone.</li>
+        <li>If prompted by Android, enable <em>Install unknown apps</em> for your browser or file manager, then tap <strong>Install</strong>.</li>
+        <li>Open <strong>CUE Splitter</strong>, tap <strong>Pick Album Folder (Auto-Detect)</strong>, and tap <strong>Split CUE Album</strong>.</li>
+      </ol>
+
+      <ol class="ru">
+        <li>Нажмите <strong>Скачать v1.0.0 APK</strong> выше и загрузите файл <code>CUE-Splitter-v1.0.0-arm64.apk</code> из раздела GitHub Releases.</li>
+        <li>Откройте скачанный APK на смартфоне Android 9+ (<code>arm64-v8a</code>).</li>
+        <li>При запросе системы разрешите <em>Установку неизвестных приложений</em> для браузера или файлового менеджера и нажмите <strong>Установить</strong>.</li>
+        <li>Запустите <strong>CUE Splitter</strong>, нажмите <strong>Выбрать папку альбома (Авто)</strong> и затем <strong>Нарезать альбом</strong>.</li>
+      </ol>
+
+      <div class="sha">
+        <strong>SHA-256 (CUE-Splitter-v1.0.0-arm64.apk):</strong><br />
+        ce1ca4d9c12d8d629bd61d1db6b1a2ae4fb938e63818ca24dc0196768779706c
+      </div>
+
+      <div class="badges">
+        <span class="badge">75fps CDDA Math</span>
+        <span class="badge">UTF-8 &amp; Windows-1251</span>
+        <span class="badge">FFmpeg 7.1.1 + metaflac 1.4.3</span>
+        <span class="badge">Pure Android SAF</span>
+        <span class="badge">GPL-2.0-or-later</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="en">Key Features</h2>
+      <h2 class="ru">Ключевые возможности</h2>
+      <ul class="en">
+        <li><strong>Exact 75fps CDDA Timestamps:</strong> Sample-accurate millisecond slicing from <code>INDEX 01</code> cues.</li>
+        <li><strong>Russian Archive Friendly:</strong> Automatic <code>Windows-1251 (CP1251)</code> &amp; <code>UTF-8</code> decoding — zero garbled Cyrillic track titles.</li>
+        <li><strong>Audiophile Controls:</strong> <code>0.0 dB</code> bit-perfect split or double-precision headroom (<code>-3.5 dB</code> default), 16-bit CDDA or 24-bit FLAC output.</li>
+        <li><strong>Clean Archival Metadata:</strong> Strips ghost <code>CUESHEET</code> blocks, embeds clean cover art, writes Track + Album ReplayGain 2.0, and exports <code>ReplayGain_Log.txt</code>.</li>
+        <li><strong>Zero Permissions Creep:</strong> 100% offline, no internet permission, no trackers, pure Android Storage Access Framework (SAF).</li>
+      </ul>
+      <ul class="ru">
+        <li><strong>Точная математика 75fps CDDA:</strong> Покадровая нарезка по меткам <code>INDEX 01</code> с точностью до миллисекунд.</li>
+        <li><strong>Идеально для кириллических архивов:</strong> Автоматическое определение <code>Windows-1251 (CP1251)</code> и <code>UTF-8</code> без «кракозябр».</li>
+        <li><strong>Аудиофильские настройки:</strong> Побитовая нарезка (<code>0.0 дБ</code>) или двойная точность Headroom (<code>-3.5 дБ</code> по умолчанию), вывод 16-бит CDDA или 24-бит FLAC.</li>
+        <li><strong>Чистые теги для коллекции:</strong> Удаление встроенных блоков <code>CUESHEET</code>, встраивание чистой обложки, сканирование ReplayGain 2.0 и экспорт <code>ReplayGain_Log.txt</code>.</li>
+        <li><strong>Полная приватность:</strong> 100% офлайн, без доступа к интернету и без лишних разрешений на память (только Android SAF).</li>
+      </ul>
+    </div>
+
+    <footer>
+      HifiGirl • CUE Splitter — Open Source (GPL-2.0-or-later) • Built with FFmpeg &amp; FLAC metaflac
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var isRu = (navigator.language || "").toLowerCase().startsWith("ru");
+      if (isRu) document.body.classList.add("lang-ru");
+      document.getElementById("langToggle").addEventListener("click", function () {
+        document.body.classList.toggle("lang-ru");
+      });
+    })();
+  </script>
+</body>
+</html>
