@@ -22,7 +22,7 @@
 1. Download **`CUE-Splitter-v1.0.0-arm64.apk`** from **Releases** (or `github-release-assets/` in this archive).
 2. Tap the APK on your Android 9+ (`arm64-v8a`) phone and allow installation from unknown sources if prompted.
 3. **SHA-256:** for ver1.0 `ce1ca4d9c12d8d629bd61d1db6b1a2ae4fb938e63818ca24dc0196768779706c`
-4. SHA For new versions will be published on the releases page. Please check.
+4. SHA for new versions will be published on the releases page. Please check.
 
 > **Samsung & Sideloading Note:**
 > 1. **Samsung Auto Blocker:** Temporarily disable it under **Settings → Security and privacy → Auto Blocker** before installing (you can re-enable it immediately after) [1.1.1].
