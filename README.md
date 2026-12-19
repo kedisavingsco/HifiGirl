@@ -56,3 +56,5 @@ GNU General Public License v2.0 or later (`LICENSE`). See [`THIRD_PARTY_LICENSES
 
 ## GitHub Pages Install Site
 Enable **Settings → Pages → Source: `Deploy from a branch` → `/docs`** to publish the bilingual EN/RU install page (`docs/index.html`).
+
+![Badge](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2Fkedisavingsco%2FHifiGirl&label=HifiGirl+Repo&icon=github&color=%23331904&message=&style=flat&tz=localtime)
